@@ -5,16 +5,16 @@
 
 /* ---------- CSS custom properties ---------- */
 :root {
-  --bg:          #080c14;
-  --surface:     #0d1221;
-  --surface-2:   #111827;
+  --bg:          #e7ecf6;
+  --surface:     #e2e5ee;
+  --surface-2:   #e2e5ee;
   --border:      #1e2d45;
   --accent:      #60a5fa;   /* electric blue  */
   --accent-2:    #a78bfa;   /* violet / AI    */
   --accent-glow: rgba(96, 165, 250, 0.15);
-  --text:        #e2e8f0;
-  --text-muted:  #94a3b8;
-  --text-faint:  #4b5c75;
+  --text:        #1d1e1f;
+  --text-muted:  #212223;
+  --text-faint:  #4d5053;
   --font-sans:   'Inter', system-ui, -apple-system, sans-serif;
   --font-mono:   'JetBrains Mono', 'Fira Code', monospace;
   --radius:      8px;
@@ -39,8 +39,8 @@ body {
   -webkit-font-smoothing: antialiased;
   /* subtle star-field texture */
   background-image:
-    radial-gradient(ellipse at 20% 10%, rgba(96,165,250,.06) 0%, transparent 60%),
-    radial-gradient(ellipse at 80% 90%, rgba(167,139,250,.05) 0%, transparent 60%);
+    radial-gradient(ellipse at 20% 10%, rgb(207, 217, 229) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 90%, rgb(203, 199, 216) 0%, transparent 60%);
   background-attachment: fixed;
 }
 
@@ -121,7 +121,7 @@ li { margin-bottom: .35rem; }
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(8,12,20,.85);
+  background: rgba(238, 241, 247, 0.85);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border);
@@ -226,7 +226,7 @@ li { margin-bottom: .35rem; }
   font-weight: 600;
   letter-spacing: -.03em;
   margin-bottom: .5rem;
-  background: linear-gradient(135deg, #e2e8f0 30%, var(--accent) 100%);
+  background: linear-gradient(135deg, #325682 30%, var(--accent) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;

@@ -10,4 +10,4 @@ echo "Installing Python dependencies..."
 python -m pip install -q -r requirements.txt
 
 echo "Building and serving at http://localhost:8000 (autoreload enabled)..."
-pelican content -s pelicanconf.py -o output --autoreload --listen --port 8000
+pelican content -s pelicanconf.py -o output --autoreload --listen --port 8003
