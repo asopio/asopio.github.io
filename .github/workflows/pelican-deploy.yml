@@ -8,8 +8,10 @@
 name: Deploy Pelican Site
 
 on:
-  workflow_dispatch:  # manual trigger only — update when ready to go live
-
+  push: 
+    branches: [main]
+  # workflow_dispatch:  # manual trigger only — update when ready to go live
+  
 permissions:
   contents: write  # needed to push to gh-pages branch
 
