@@ -10,3 +10,8 @@ Gemfile.lock
 pelican/output/
 __pycache__/
 *.pyc
+
+# Pixi environment for local building & serving 
+pelican/.pixi
+pelican/pixi.toml
+pelican/pixi.lock
