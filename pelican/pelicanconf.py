@@ -26,7 +26,7 @@ ARTICLE_SAVE_AS = '{date:%Y}/{date:%m}/{date:%d}/{slug}/index.html'
 # Content source paths
 ARTICLE_PATHS = ['']
 PAGE_PATHS = ['pages']
-STATIC_PATHS = ['extra']
+STATIC_PATHS = ['extra', 'presentations']
 EXTRA_PATH_METADATA = {
     'extra/CNAME': {'path': 'CNAME'},
 }

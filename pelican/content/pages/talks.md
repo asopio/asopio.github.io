@@ -13,28 +13,15 @@ Description: Public talks, seminars, and conference presentations.
     <div class="talk-list">
 
       <div class="talk-item">
-        <div class="talk-year">2023</div>
+        <div class="talk-year">2026</div>
         <div>
-          <div class="talk-title">GNNs for Jet Tagging: the Lund Plane Approach</div>
-          <div class="talk-venue">ATLAS Machine Learning Workshop, CERN, Geneva</div>
+          <div class="talk-title">Classifying Hadronic Objects in ATLAS with ML/AI Algorithms</div>
+          <div class="talk-venue">International Conference on High-Energy Physics, Natal, Brazil</div>
+          <hr>
+          <embed src="/presentations/20260730_ichep_mlai_jets.pdf" type="application/pdf" width="100%" height="500px">
         </div>
       </div>
 
-      <div class="talk-item">
-        <div class="talk-year">2023</div>
-        <div>
-          <div class="talk-title">Graph Neural Networks with Julia and Flux.jl</div>
-          <div class="talk-venue">JuliaCon Satellite — HEP Computing Session</div>
-        </div>
-      </div>
-
-      <div class="talk-item">
-        <div class="talk-year">2023</div>
-        <div>
-          <div class="talk-title">IMC Prosperity: Algorithmic Trading Strategies</div>
-          <div class="talk-venue">IMC Prosperity Challenge Awards, Amsterdam</div>
-        </div>
-      </div>
 
     </div>
   </section>
